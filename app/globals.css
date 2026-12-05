@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* This site's stylesheet. It is the site's own file: its engineer writes the
+   design system here (the :root values, the base styles, anything else).
+   The platform ships no values and no base styles. The block below only
+   names Tailwind utilities after CSS variables (bg-accent → var(--accent),
+   rounded-control → var(--radius-control), …) so the site's own markup has
+   class names to use; a variable the site does not define paints nothing. Rename, extend or delete it as the design needs. */
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-foreground: var(--text);
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+  --color-secondary: var(--secondary);
+  --color-secondary-ink: var(--secondary-ink);
+  --color-secondary-soft: var(--secondary-soft);
+  --color-secondary-line: var(--secondary-line);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-ok-ink: var(--ok-ink);
+  --color-warn-ink: var(--warn-ink);
+  --color-bad-ink: var(--bad-ink);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad-soft: var(--bad-soft);
+  --color-ok-line: var(--ok-line);
+  --color-warn-line: var(--warn-line);
+  --color-bad-line: var(--bad-line);
+
+  --spacing-related: var(--space-related);
+  --spacing-group: var(--space-group);
+  --spacing-section: var(--space-section);
+
+  --text-display: var(--type-display);
+  --text-title: var(--type-title);
+  --text-heading: var(--type-heading);
+  --text-lead: var(--type-lead);
+
+  --radius-panel: var(--radius);
+  --radius-control: var(--radius-control);
+}
+.score-sheet{background:#edf3f4;color:#102e3b;font:17px/1.6 system-ui;min-height:100vh;padding:0 max(5vw,calc((100vw - 1040px)/2))}.score-sheet header,.score-sheet footer{display:flex;align-items:center;gap:1rem;padding:1.2rem 0;border-bottom:1px solid #adc4cf}.score-sheet header{justify-content:space-between}.score-sheet header>a,.score-sheet h1,.score-sheet h2{font-family:Georgia,serif}.score-sheet h1{font-size:clamp(2.4rem,5vw,4rem);line-height:1.09;margin:2rem 0 1rem}.score-sheet h2{font-size:1.85rem}.score-sheet h3,.score-sheet header>a{font-weight:700}.score-sheet p{max-width:74ch;margin:.75em 0}.score-sheet a{color:#225268;text-decoration:underline;text-underline-offset:3px}.score-sheet section,.score-sheet form,.score-sheet footer{border-top:1px solid #aec6cd;margin-top:2rem;padding:1.4rem 0}.score-sheet article{margin:1em 0}.score-sheet input,.score-sheet textarea{display:block;border:1px solid #607e8c;border-radius:4px;background:white;width:min(100%,580px);padding:.6em}.score-sheet textarea{min-height:8rem}.score-sheet button{background:#225268;color:white;padding:.65em 1.3em;border-radius:4px;margin-top:1rem}.score-sheet th,.score-sheet td{border-bottom:1px solid #acbec5;text-align:left;padding:.4em}.score-sheet table{width:100%;font-size:clamp(.8rem,2vw,1rem)}.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:1em}.tiers article{padding:1rem;border:1px solid #adc1ca;background:white}.score-sheet>a:first-child:not(:focus){position:absolute;clip-path:inset(100%)}

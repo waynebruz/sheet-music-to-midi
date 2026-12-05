@@ -6,14 +6,14 @@
   "ctas": [
     {
       "label": "Convert a page",
-      "href": "/",
+      "href": "/#converter",
       "primary": false
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Choose a plan",
+      "title": "Plans",
       "body": "",
       "items": [
         {
@@ -115,32 +115,32 @@
       }
     },
     {
-      "id": "faq",
-      "title": "Billing questions",
-      "body": "For help with a payment, use the [contact form](/contact/) and include the date of the charge."
+      "id": "checkout-trust",
+      "title": "Using Free",
+      "body": "Convert one page at a time on your device. No account or payment details needed."
     },
     {
-      "id": "checkout-trust",
-      "title": "Checkout",
-      "body": "Secure checkout."
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Practice and Studio are not available to buy yet. These terms describe the planned subscriptions."
     }
   ],
   "faq": [
     {
-      "question": "When does my subscription renew?",
-      "answer": "It renews automatically each month or year, depending on the billing period you choose. Any applicable tax and your total appear before you confirm payment."
+      "question": "How often will paid plans renew?",
+      "answer": "Subscriptions will renew automatically each month or year, depending on the billing period. The total, including any applicable tax, will appear before payment."
     },
     {
-      "question": "When do my pages reset?",
-      "answer": "Pages reset monthly based on the date your subscription started, even if you pay yearly. Unused pages do not carry over."
+      "question": "When will page allowances reset?",
+      "answer": "Allowances will reset monthly on the subscription anniversary date, including for yearly plans. Unused pages will not carry over."
     },
     {
-      "question": "What happens if I cancel?",
-      "answer": "Cancel through your billing account to stop the next renewal. Paid features remain available until the end of the period you’ve paid for."
+      "question": "How will cancellation work?",
+      "answer": "Canceling in the billing account will stop the next renewal. Paid features will remain available through the end of the paid period."
     },
     {
-      "question": "How do I ask for a refund?",
-      "answer": "Check the [refund terms](/terms/) for eligibility and use the [contact form](/contact/) if you need help with a charge."
+      "question": "Where can I find the refund policy?",
+      "answer": "See the [refund terms](/terms/) for eligibility or use the [contact form](/contact/) for billing questions."
     }
   ],
   "schema": {
@@ -168,34 +168,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "When does my subscription renew?",
+            "name": "How often will paid plans renew?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It renews automatically each month or year, depending on the billing period you choose. Any applicable tax and your total appear before you confirm payment."
+              "text": "Subscriptions will renew automatically each month or year, depending on the billing period. The total, including any applicable tax, will appear before payment."
             }
           },
           {
             "@type": "Question",
-            "name": "When do my pages reset?",
+            "name": "When will page allowances reset?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pages reset monthly based on the date your subscription started, even if you pay yearly. Unused pages do not carry over."
+              "text": "Allowances will reset monthly on the subscription anniversary date, including for yearly plans. Unused pages will not carry over."
             }
           },
           {
             "@type": "Question",
-            "name": "What happens if I cancel?",
+            "name": "How will cancellation work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cancel through your billing account to stop the next renewal. Paid features remain available until the end of the period you’ve paid for."
+              "text": "Canceling in the billing account will stop the next renewal. Paid features will remain available through the end of the paid period."
             }
           },
           {
             "@type": "Question",
-            "name": "How do I ask for a refund?",
+            "name": "Where can I find the refund policy?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Check the refund terms for eligibility and use the contact form if you need help with a charge."
+              "text": "See the refund terms for eligibility or use the contact form for billing questions."
             }
           }
         ]

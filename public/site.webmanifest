@@ -1,0 +1,16 @@
+{
+  "name": "Sheet Music to MIDI",
+  "short_name": "Sheet Music to MIDI",
+  "description": "Turn a page of printed sheet music into an editable MIDI file. Listen and check the notes in your browser before downloading.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#edf3f4",
+  "theme_color": "#edf3f4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Sheet Music to MIDI Support & Contact",
+  "description": "Use the contact form for recognition errors, feature requests, billing questions, or privacy requests.",
+  "h1": "Contact",
+  "heroText": "This is an independent site run by its owner. Use the form on this page and give a reply address you can check.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "message-details",
+      "title": "What to include",
+      "body": "Choose the details that fit your message. Do not include passwords or full card numbers.",
+      "items": [
+        {
+          "title": "Recognition error",
+          "body": "Tell us the input format, your device and browser, the page and bar number, and what the score shows compared with what the tool detected."
+        },
+        {
+          "title": "Feature request",
+          "body": "Describe the score you work with and where your current workflow gets stuck."
+        },
+        {
+          "title": "Billing question",
+          "body": "Include the receipt reference and charge date if available. Check [plan and billing options](/pricing/) for current offers."
+        },
+        {
+          "title": "Privacy request",
+          "body": "Say what information the request concerns and what you want done. See the [privacy policy](/privacy/) for more on support messages."
+        }
+      ]
+    },
+    {
+      "id": "outside-support",
+      "title": "Third-party software",
+      "body": "For help with settings in another music app, contact that app’s support."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Sheet Music to MIDI",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Contact",
+        "item": "https://site.example/contact/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1163 @@
+{
+  "title": "Sheet Music to MIDI",
+  "description": "Turn a page of printed sheet music into an editable MIDI file. Listen and check the notes in your browser before downloading.",
+  "brandName": "Sheet Music to MIDI",
+  "domain": "sheet-music-to-midi.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Sheet Music to MIDI Converter — Free Single-Page Export",
+      "description": "Sheet Music to MIDI turns a printed melody into an editable file. Check flagged bars, listen, and download one page free without signing in.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Converter",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "3b4a06799dad4634e5ec28b3a10d01cac6e8bb24b2824bd97d07be9752d1c5c0",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:87e00629993d7f12fa47618b4cfca381741f1bb531a00757a328e7c51c9046c5",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Sheet Music to MIDI Pricing",
+      "description": "Compare Free, Practice and Studio. See what you pay first, what each plan includes and how billing works.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "65c469bd13e42e8a285f326c85242a927db99fb52b5c5f3d5b510eacd50d90fd",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:a4345bfe16a0ced26dc2d7517c1ba6392d3cb1064bb50d50c0a4fef8dbc4c7d1",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About Sheet Music to MIDI",
+      "description": "See how printed melodies are recognized, what you can check against the score, and who runs the site.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "5155766d1ec6e89a7b6680e498126f51a1f50bcba81080661e5c9740a4d0ad29",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:8dec30bba9d6fb0d2dce51c354bf6a67bb6c49702100715587a80cb4e8778bb3",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Sheet Music to MIDI Support & Contact",
+      "description": "Use the contact form for recognition errors, feature requests, billing questions, or privacy requests.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "c529bd5b97798bb1152c05b5aa81bef78a98342c4e1d444b94325b617e5cb597",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:f6825ab78234126b186ed370dba2ed0c561aa481b57ebc8482b90b82bef02e51",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Sheet Music to MIDI Privacy",
+      "description": "Understand how score recognition handles your files and how the site uses the information you send through the contact form.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "52a54daf166b9f44570e75692ef288a0477fd623734158ffb2e9d657a475a24f",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:e0bbaf40e066918bbc051715d7d4db45a2053a97b2295db93ae9dad0d25eb05a",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Sheet Music to MIDI | Terms",
+      "description": "Read the terms for using scores, checking exports, and managing a paid subscription.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Sheet Music to MIDI | Terms",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "6904ef23b7fda7639216dfb8a90bf9ec449af1c6f170dbc09e72d9629b4f7ec2",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5d042914ee4bcf9949e491b8f20185be5eccf97806fc54e83c37af659622ea6b",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Converter",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#edf3f4",
+    "surface": "#ffffff",
+    "text": "#102e3b",
+    "accent": "#225268",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [],
+    "typeScale": 1.35,
+    "headingWeight": 500,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#edf3f4",
+      "surface": "#ffffff",
+      "text": "#102e3b",
+      "accent": "#225268",
+      "secondary": "#bfd5de",
+      "gradient": {
+        "angle": 195,
+        "from": "#d5e0e3",
+        "to": "#b0c3ca"
+      },
+      "font": "'Public Sans', Arial, sans-serif",
+      "headingFont": "Georgia, serif"
+    },
+    "variantDefaults": {},
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.1
+      },
+      "textureOpacity": 0
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Your printed melody becomes editable",
+      "lede": "Choose a printed score page, listen to the notes and take the MIDI file into your music software."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "group",
+          "variant": "one score workspace with contextual modes",
+          "children": [
+            {
+              "type": "tool",
+              "capability": "page"
+            },
+            {
+              "type": "tool",
+              "capability": "merge"
+            },
+            {
+              "type": "tool",
+              "capability": "batch"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "supported-scores"
+        },
+        {
+          "type": "steps",
+          "source": "prepare-page"
+        },
+        {
+          "type": "steps",
+          "source": "check-and-import"
+        },
+        {
+          "type": "prose",
+          "source": "work-with-notes"
+        },
+        {
+          "type": "prose",
+          "source": "whole-piece"
+        },
+        {
+          "type": "faq",
+          "source": "recognition"
+        },
+        {
+          "type": "actions",
+          "source": "return-to-tool"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "cards",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "prose",
+            "source": "checkout-trust"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "steps",
+            "source": "recognition-method"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "prose",
+            "source": "owner"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "working contact form with inline delivery receipt"
+          },
+          {
+            "type": "prose",
+            "source": "message-details"
+          },
+          {
+            "type": "prose",
+            "source": "outside-support"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "score-files"
+          },
+          {
+            "type": "prose",
+            "source": "support-data"
+          },
+          {
+            "type": "prose",
+            "source": "privacy-requests"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "score-rights"
+          },
+          {
+            "type": "prose",
+            "source": "recognition-results"
+          },
+          {
+            "type": "prose",
+            "source": "billing-terms"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "group",
+            "variant": "one score workspace with contextual modes",
+            "children": [
+              {
+                "type": "tool",
+                "capability": "page"
+              },
+              {
+                "type": "tool",
+                "capability": "merge"
+              },
+              {
+                "type": "tool",
+                "capability": "batch"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "supported-scores"
+          },
+          {
+            "type": "steps",
+            "source": "prepare-page"
+          },
+          {
+            "type": "steps",
+            "source": "check-and-import"
+          },
+          {
+            "type": "prose",
+            "source": "work-with-notes"
+          },
+          {
+            "type": "prose",
+            "source": "whole-piece"
+          },
+          {
+            "type": "faq",
+            "source": "recognition"
+          },
+          {
+            "type": "actions",
+            "source": "return-to-tool"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "page",
+      "title": "Recognize one page",
+      "jtbd": "Recognize a selected printed monophonic score page from a PDF, JPG or PNG on the device, preview the detected melody with flagged bars linked to the source, and export an editable MIDI file.",
+      "inputs": [
+        {
+          "id": "score",
+          "kind": "file",
+          "label": "Choose score",
+          "required": true,
+          "typical": {
+            "kind": "document",
+            "profile": "一张清晰的单声部印刷练习谱，通常是数十千字节的单页文档，或数兆字节的手机照片。"
+          }
+        },
+        {
+          "id": "clef",
+          "kind": "select",
+          "label": "Clef",
+          "options": [
+            {
+              "value": "treble",
+              "label": "Treble"
+            },
+            {
+              "value": "bass",
+              "label": "Bass"
+            },
+            {
+              "value": "alto",
+              "label": "Alto"
+            }
+          ]
+        },
+        {
+          "id": "tempo",
+          "kind": "number",
+          "label": "Playback tempo (BPM)"
+        }
+      ],
+      "output": {
+        "label": "Detected melody",
+        "description": "原页旁显示真实识出的音符及数量；低置信度小节可跳回原谱。试听、暂停、停止和整页 MIDI 导出使用同一事件表。后台解码、读谱、整理旋律分别报告实际完成量。测试谱只有五条谱线、中线上的一个实心符头及其符干；在高音谱号下是 B4，不应把五条谱线计为五个音。"
+      },
+      "acceptance": [
+        {
+          "id": "single-note-page",
+          "given": {
+            "clef": "treble",
+            "tempo": "90"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "1 note"
+            },
+            {
+              "kind": "contains",
+              "value": "B4"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "success",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "click",
+              "target": "Play melody"
+            },
+            {
+              "do": "expect-audio"
+            },
+            {
+              "do": "click",
+              "target": "Pause melody"
+            },
+            {
+              "do": "download",
+              "target": "Export piece",
+              "minBytes": 30,
+              "type": "mid"
+            }
+          ],
+          "files": {
+            "score": {
+              "name": "middle-line.pdf",
+              "mimeType": "application/pdf",
+              "base64": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCiAgMiAwIG9iago8PCAvVHlwZSAvUGFnZXMgL0tpZHMgWzMgMCBSXSAvQ291bnQgMSAgPj4KZW5kb2JqCiAgMyAwIG9iago8PCAvVHlwZSAvUGFnZSAgL1BhcmVudCAgMiAwIFIgL01lZGlhQm94IFswIDAgMjAwIDEyMCBdIC9Db250ZW50cyAgNCAwIFIgPj4KZW5kb2JqCiAgNCAwIG9iago8PCAvTGVuZ3RoIDEyNiA+PgpzdHJlYW0KMjAgNDAgMTYwIDEgcmUgZgogMjAgNTAgMTYwIDEgcmUgZgogMjAgNjAgMTYwIDEgcmUgZgogMjAgNzAgMTYwIDEgcmUgZgogMjAgODAgMTYwIDEgcmUgZgogODAgNTcgMTAgNiAgcmUgZgogODkgNjAgMSAgMzUgcmUgZgogCmVuZHN0cmVhbQplbmRvYmoKdHJhaWxlcgo8PCAvUm9vdCAxIDAgUiAvU2l6ZSA1ID4+CiUlRU9GCg=="
+            }
+          },
+          "expectedState": "success"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "谱件、页图和音符留在设备。先从栅格页定位谱线，再辨认符头、符干及小节；如使用本机模型，从本站加载权重。不得根据文件名或文档文字生成音符。"
+    },
+    {
+      "id": "merge",
+      "title": "Merge ordered pages",
+      "jtbd": "Merge ordered pages of a printed monophonic score, let the user correct pitch and duration against the source, and export the combined melody as one MIDI file.",
+      "inputs": [
+        {
+          "id": "pages",
+          "kind": "file",
+          "label": "Choose score pages",
+          "required": true,
+          "multiple": true,
+          "typical": {
+            "kind": "document",
+            "profile": "同一练习曲的二至八张印刷谱页，每页约数十千字节至数兆字节，以文档或照片提供。"
+          }
+        },
+        {
+          "id": "mode",
+          "kind": "select",
+          "label": "Arrange files",
+          "options": [
+            {
+              "value": "ordered",
+              "label": "One score, ordered pages"
+            },
+            {
+              "value": "batch",
+              "label": "Batch, one score per file"
+            }
+          ]
+        },
+        {
+          "id": "clef",
+          "kind": "select",
+          "label": "Clef",
+          "options": [
+            {
+              "value": "treble",
+              "label": "Treble"
+            },
+            {
+              "value": "bass",
+              "label": "Bass"
+            },
+            {
+              "value": "alto",
+              "label": "Alto"
+            }
+          ]
+        },
+        {
+          "id": "duration",
+          "kind": "select",
+          "label": "Note duration",
+          "options": [
+            {
+              "value": "4",
+              "label": "Quarter note"
+            },
+            {
+              "value": "2",
+              "label": "Half note"
+            },
+            {
+              "value": "8",
+              "label": "Eighth note"
+            },
+            {
+              "value": "16",
+              "label": "Sixteenth note"
+            }
+          ]
+        },
+        {
+          "id": "tempo",
+          "kind": "number",
+          "label": "Playback tempo (BPM)"
+        }
+      ],
+      "output": {
+        "label": "Combined melody",
+        "description": "按页队列排列同一首曲子的音符，显示页数、音符数及选中音符的音高和时值；页旁可前移、后移或移除。点击音符 [data-note] 后在原谱旁修改，立即更新试听及导出的同一个 MIDI 文件。验收用具备有效权益的沙盒账号，不跳过交付许可。"
+      },
+      "acceptance": [
+        {
+          "id": "two-pages-one-piece",
+          "given": {
+            "mode": "ordered",
+            "clef": "treble",
+            "tempo": "90"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "2 pages"
+            },
+            {
+              "kind": "contains",
+              "value": "2 notes"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "success",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-note]",
+              "min": 2,
+              "max": 2
+            },
+            {
+              "do": "click",
+              "target": "[data-note]",
+              "nth": 1
+            },
+            {
+              "do": "select",
+              "target": "Note pitch",
+              "value": "C5"
+            },
+            {
+              "do": "select",
+              "target": "Note duration",
+              "value": "2"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "C5"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Half note"
+            },
+            {
+              "do": "download",
+              "target": "Export piece",
+              "minBytes": 35,
+              "type": "mid"
+            }
+          ],
+          "files": {
+            "pages": {
+              "name": "line-study.pdf",
+              "mimeType": "application/pdf",
+              "base64": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCiAgMiAwIG9iago8PCAvVHlwZSAvUGFnZXMgL0tpZHMgWzMgMCBSXSAvQ291bnQgMSAgPj4KZW5kb2JqCiAgMyAwIG9iago8PCAvVHlwZSAvUGFnZSAgL1BhcmVudCAgMiAwIFIgL01lZGlhQm94IFswIDAgMjAwIDEyMCBdIC9Db250ZW50cyAgNCAwIFIgPj4KZW5kb2JqCiAgNCAwIG9iago8PCAvTGVuZ3RoIDEyNiA+PgpzdHJlYW0KMjAgNDAgMTYwIDEgcmUgZgogMjAgNTAgMTYwIDEgcmUgZgogMjAgNjAgMTYwIDEgcmUgZgogMjAgNzAgMTYwIDEgcmUgZgogMjAgODAgMTYwIDEgcmUgZgogODAgNTcgMTAgNiAgcmUgZgogODkgNjAgMSAgMzUgcmUgZgogCmVuZHN0cmVhbQplbmRvYmoKdHJhaWxlcgo8PCAvUm9vdCAxIDAgUiAvU2l6ZSA1ID4+CiUlRU9GCg=="
+            }
+          },
+          "expectedState": "success"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "排序、校对和编码均在本机进行。服务端只核验账号、权益、任务数量及交付许可，不接收谱件、文件名、音符或成品。"
+    },
+    {
+      "id": "batch",
+      "title": "Recognize a batch",
+      "jtbd": "Process a batch of printed monophonic scores on the device and export each recognized piece as editable MusicXML or MIDI.",
+      "inputs": [
+        {
+          "id": "pieces",
+          "kind": "file",
+          "label": "Choose scores",
+          "required": true,
+          "multiple": true,
+          "typical": {
+            "kind": "document",
+            "profile": "二至五首独立练习曲，每个文件一首，通常为多页印刷文档或单页照片，每份数十千字节至数兆字节。"
+          }
+        },
+        {
+          "id": "mode",
+          "kind": "select",
+          "label": "Arrange files",
+          "options": [
+            {
+              "value": "ordered",
+              "label": "One score, ordered pages"
+            },
+            {
+              "value": "batch",
+              "label": "Batch, one score per file"
+            }
+          ]
+        },
+        {
+          "id": "format",
+          "kind": "select",
+          "label": "Export format",
+          "options": [
+            {
+              "value": "midi",
+              "label": "MIDI"
+            },
+            {
+              "value": "musicxml",
+              "label": "MusicXML"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Recognized pieces",
+        "description": "每个输入文件有自己的一行 [data-piece-result]，完成即显示音符数并可试听。导出前显示每首的实际输出文件名；压缩包内每首一个可编辑文件，同名时不覆盖。验收使用有效的批处理沙盒权益。"
+      },
+      "acceptance": [
+        {
+          "id": "two-independent-scores",
+          "given": {
+            "mode": "batch",
+            "format": "musicxml"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "staff-study.musicxml"
+            },
+            {
+              "kind": "contains",
+              "value": "staff-study-2.musicxml"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "success",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-piece-result][data-note-count='1']",
+              "min": 2,
+              "max": 2
+            },
+            {
+              "do": "download",
+              "target": "Export batch as ZIP",
+              "minBytes": 220,
+              "type": "zip"
+            }
+          ],
+          "files": {
+            "pieces": {
+              "name": "staff-study.pdf",
+              "mimeType": "application/pdf",
+              "base64": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCiAgMiAwIG9iago8PCAvVHlwZSAvUGFnZXMgL0tpZHMgWzMgMCBSXSAvQ291bnQgMSAgPj4KZW5kb2JqCiAgMyAwIG9iago8PCAvVHlwZSAvUGFnZSAgL1BhcmVudCAgMiAwIFIgL01lZGlhQm94IFswIDAgMjAwIDEyMCBdIC9Db250ZW50cyAgNCAwIFIgPj4KZW5kb2JqCiAgNCAwIG9iago8PCAvTGVuZ3RoIDEyNiA+PgpzdHJlYW0KMjAgNDAgMTYwIDEgcmUgZgogMjAgNTAgMTYwIDEgcmUgZgogMjAgNjAgMTYwIDEgcmUgZgogMjAgNzAgMTYwIDEgcmUgZgogMjAgODAgMTYwIDEgcmUgZgogODAgNTcgMTAgNiAgcmUgZgogODkgNjAgMSAgMzUgcmUgZgogCmVuZHN0cmVhbQplbmRvYmoKdHJhaWxlcgo8PCAvUm9vdCAxIDAgUiAvU2l6ZSA1ID4+CiUlRU9GCg=="
+            }
+          },
+          "expectedState": "success"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "逐曲在设备上识别并编码；服务端核验权益及数量，兑换交付许可后本机打包，不发送文件名、谱页或旋律。"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Recognize a selected printed monophonic score page from a PDF, JPG or PNG on the device, preview the detected melody with flagged bars linked to the source, and export an editable MIDI file.",
+      "Merge ordered pages of a printed monophonic score, let the user correct pitch and duration against the source, and export the combined melody as one MIDI file.",
+      "Process a batch of printed monophonic scores on the device and export each recognized piece as editable MusicXML or MIDI."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "d43375a610b2ab637dd087f3d669bcca3cf31d5cd613e37c96ebc5ebd37babb8",
+  "assetPlan": [
+    {
+      "path": "/images/printed-part.jpg",
+      "subject": "Printed sheet music",
+      "purpose": "",
+      "alt": "A close view of printed notation",
+      "source": "https://images.pexels.com/photos/14010637/pexels-photo-14010637.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/close-up-photo-of-rolled-music-sheets-14010637/",
+      "license": "pexels-license",
+      "attribution": "Van3ssa 🕊️peace 💕 love🕊️ via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "supported-scores",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/score-stand.jpg",
+      "subject": "A printed score open on a stand",
+      "purpose": "",
+      "alt": "Sheet music on a music stand",
+      "source": "https://images.pexels.com/photos/8519635/pexels-photo-8519635.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-musical-notes-on-a-music-stand-8519635/",
+      "license": "pexels-license",
+      "attribution": "Yan Krukau via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "prepare-page",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/reading-part.jpg",
+      "subject": "A musician reading a part during practice",
+      "purpose": "",
+      "alt": "A musician referring to a printed part",
+      "source": "https://images.pexels.com/photos/38240008/pexels-photo-38240008.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/orchestra-rehearsal-with-sheet-music-38240008/",
+      "license": "pexels-license",
+      "attribution": "Plato Terentev via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "work-with-notes",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/home-hero.png",
+      "subject": "hero figure depicting the product's core outcome",
+      "purpose": "",
+      "alt": "illustration of the product's core outcome",
+      "source": "https://images.pexels.com/photos/20209013/pexels-photo-20209013.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/photo-of-a-sculpture-20209013/",
+      "license": "pexels-license",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pages-per-score.svg",
+      "subject": "Pages per score",
+      "purpose": "",
+      "alt": "Pages per score",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pages-per-score",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pages-per-month.svg",
+      "subject": "Pages per month",
+      "purpose": "",
+      "alt": "Pages per month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pages-per-month",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/scores-per-batch.svg",
+      "subject": "Scores per batch",
+      "purpose": "",
+      "alt": "Scores per batch",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "scores-per-batch",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/merge-pages-into-one-piece.svg",
+      "subject": "Merge pages into one piece",
+      "purpose": "",
+      "alt": "Merge pages into one piece",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "merge-pages-into-one-piece",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/correct-pitch-and-duration-against-the-score.svg",
+      "subject": "Correct pitch and duration against the score",
+      "purpose": "",
+      "alt": "Correct pitch and duration against the score",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "correct-pitch-and-duration-against-the-score",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/export-formats.svg",
+      "subject": "Export formats",
+      "purpose": "",
+      "alt": "Export formats",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "export-formats",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#edf3f4;--surface:#fff;--text:#102e3b;--accent:#225268;--field:#bfd5de}*{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--text);font:18px/1.5 'Public Sans',Arial,sans-serif}h1,h2,h3{font-family:Georgia,serif;font-weight:500;text-wrap:balance;line-height:1.06}p,li{text-wrap:pretty}p{max-width:72ch}button,input,select,textarea{font:inherit}button{min-height:48px;padding:10px 22px;border-radius:6px}a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid #176a89;outline-offset:3px}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "page",
+      "merge",
+      "batch"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/home-hero.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Converter",
+      "links": [
+        {
+          "label": "Converter",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "This is an independent site run by its owner.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
+    ]
+  }
+}

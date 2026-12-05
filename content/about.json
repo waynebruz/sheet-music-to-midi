@@ -1,0 +1,48 @@
+{
+  "title": "About Sheet Music to MIDI",
+  "description": "See how printed melodies are recognized, what you can check against the score, and who runs the site.",
+  "h1": "About Sheet Music to MIDI",
+  "heroText": "For students, teachers, and players who want to practice a printed tune without entering every note by hand.",
+  "ctas": [
+    {
+      "label": "Convert a score",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "recognition-method",
+      "title": "From page to notes",
+      "body": "The tool reads a single melody from a selected printed page in a PDF, JPG, or PNG on your device. The preview links each flagged measure to the original so you can check details like accidentals before exporting an editable MIDI file."
+    },
+    {
+      "id": "scope",
+      "title": "One line at a time",
+      "body": "The tool is not designed to separate a melody from accompaniment or reconstruct a score with several voices."
+    },
+    {
+      "id": "owner",
+      "title": "Who runs it",
+      "body": "This is an independent site run by its owner. Use the [contact form](/contact/) to ask about the tool."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Sheet Music to MIDI",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://site.example/about/"
+      }
+    ]
+  }
+}

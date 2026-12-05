@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-04T14:00:01.271Z",
+  "assets": {
+    "/images/home-hero.png": {
+      "path": "/images/home-hero.png",
+      "width": 1880,
+      "height": 1058,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A stylized green 3D figure holds a sheet-like rectangle above a pedestal in a geometric room.",
+      "subjectTags": [
+        "3d_illustration",
+        "abstract_figure",
+        "geometric",
+        "green",
+        "pedestal",
+        "product_concept"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 96,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T14:00:01.271Z",
+      "sourceEtag": "2130988b70c239dff98b19c55abbc9f7"
+    },
+    "/images/printed-part.jpg": {
+      "path": "/images/printed-part.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Several rolled sheets of printed music are stacked together, with a pale ribbon tied around one roll.",
+      "subjectTags": [
+        "sheet_music",
+        "printed_notation",
+        "rolled_paper",
+        "ribbon",
+        "music"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T14:00:01.271Z",
+      "sourceEtag": "2cdff78e85b043260f6cc9ad2dcdb48e"
+    },
+    "/images/reading-part.jpg": {
+      "path": "/images/reading-part.jpg",
+      "width": 1880,
+      "height": 1251,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A musician holds and reads an open sheet-music part among other musicians and instruments in a dim setting.",
+      "subjectTags": [
+        "musician",
+        "sheet_music",
+        "practice",
+        "ensemble",
+        "black_and_white"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 84,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T14:00:01.271Z",
+      "sourceEtag": "0831033c601beb8029b6e4a75dea8785"
+    },
+    "/images/score-stand.jpg": {
+      "path": "/images/score-stand.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "An open music score rests on a black tripod stand in a bright room with a table, flowers, and curtains.",
+      "subjectTags": [
+        "sheet_music",
+        "music_stand",
+        "interior",
+        "practice",
+        "flowers"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 91,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T14:00:01.271Z",
+      "sourceEtag": "dbdd994d8ce078c33b05c2bc387807aa"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-04T14:00:01.271Z"
+  }
+}

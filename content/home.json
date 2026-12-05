@@ -1,0 +1,191 @@
+{
+  "title": "Sheet Music to MIDI Converter — Free Single-Page Export",
+  "description": "Sheet Music to MIDI turns a printed melody into an editable file. Check flagged bars, listen, and download one page free without signing in.",
+  "h1": "Sheet Music to MIDI",
+  "heroText": "Sheet Music to MIDI turns one page of printed sheet music into an editable MIDI file for free, without an account. Your browser reads the score on your device, so there’s no file upload or desktop app to install.",
+  "ctas": [
+    {
+      "label": "Choose a score",
+      "href": "/#converter",
+      "primary": true
+    },
+    {
+      "label": "Check which scores work",
+      "href": "/#supported-scores",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "supported-scores",
+      "title": "Which scores work?",
+      "body": "Start with a printed page in PDF, JPG or PNG. Look for a single melody on a standard five-line staff: one sounding note at a time.",
+      "items": [
+        {
+          "title": "A tune on its own",
+          "body": "A flute exercise or an unaccompanied melody is a better fit than a piano arrangement with a separate left hand. Two noteheads stacked vertically can mean two pitches played together."
+        },
+        {
+          "title": "Chord symbols above the staff",
+          "body": "If you need the harmony as well as the tune, this tool is not a fit. A chord name above a melody is not a set of accompaniment notes the tool will generate."
+        },
+        {
+          "title": "The right PDF page",
+          "body": "Find the page where the music begins; a title page or a page of performance notes may come first. A scan inside a PDF is still a picture of the score."
+        },
+        {
+          "title": "Standard printed notation",
+          "body": "Handwritten charts and guitar tablature are outside the supported scope. A recording cannot stand in for the printed page; there is no transcription from sound."
+        }
+      ]
+    },
+    {
+      "id": "prepare-page",
+      "title": "Make the staff readable",
+      "body": "Look at your source at full size before converting. If you have to guess where a tiny mark sits, replace that copy before relying on the result.",
+      "steps": [
+        {
+          "title": "Square up the page",
+          "body": "Photograph from directly above, with the page flat. A book curling near the binding can bend staff lines enough to make it hard to tell which line or space a note sits on."
+        },
+        {
+          "title": "Keep the left edge",
+          "body": "When trimming a screenshot, leave the clef and key signature at the start of each system. Keep the bottom system intact, too: clipping below the staff can take out stems or low notes."
+        },
+        {
+          "title": "Check the small marks",
+          "body": "Zoom in on the ends of the lines and look for faint dots and short lines above or below the staff. If glare hides them, move the light rather than brightening the whole photo."
+        },
+        {
+          "title": "Go back to the source",
+          "body": "If a picture arrived as a blurry message attachment, use the original scan if you have it. Enlarging the attachment won’t bring back details lost when it was resized."
+        }
+      ]
+    },
+    {
+      "id": "check-and-import",
+      "title": "Listen, check and import",
+      "body": "Use playback to hear what the tool read before taking the file into music software. Flagged bars link back to the source so you can see the exact measure in question.",
+      "steps": [
+        {
+          "title": "Listen for the first mismatch",
+          "body": "Follow the tune on paper. If the pitches sound right but the next phrase arrives early, check note duration and rests in the bar just before it. A missing dot can shorten a note."
+        },
+        {
+          "title": "Look beyond the flags",
+          "body": "A flag is a place to check, not a grade. Listen through unflagged passages as well, especially around accidentals, the sharp, flat or natural signs that can change how a note sounds."
+        },
+        {
+          "title": "Open the file in your project",
+          "body": "Download the result and use your software’s MIDI import. In a recording workstation, bring it into an instrument track, then assign a sound if the track is silent."
+        },
+        {
+          "title": "Check timing after import",
+          "body": "Compare the first phrase against the preview. If everything sounds uniformly faster or slower, check whether your project is using its own tempo before moving any notes."
+        }
+      ]
+    },
+    {
+      "id": "work-with-notes",
+      "title": "What the file carries",
+      "body": "A [standard MIDI file](https://midi.org/standard-midi-files) stores timed musical events rather than a recording. It’s a starting point for editing the tune, not a replacement for the printed page.",
+      "items": [
+        {
+          "title": "Rehearse a tricky entrance",
+          "body": "In your practice software, loop the phrase leading into the entrance. Start a little before the first note you keep missing, so the phrase gives you a cue instead of starting cold at the mistake."
+        },
+        {
+          "title": "Try a different sound",
+          "body": "Give the melody a plain piano sound to make short notes easy to hear. You can swap the instrument in your project without converting the score again."
+        },
+        {
+          "title": "Keep the original handy",
+          "body": "A notation app may choose its own way to display the imported rhythm or spell a pitch. Use the original for things like fingering, page layout and rehearsal markings."
+        }
+      ]
+    },
+    {
+      "id": "whole-piece",
+      "title": "Beyond the first page",
+      "body": "For a tune that spans several pages, [compare plans](/pricing/) for whole-piece merging and note corrections. If you regularly prepare several pieces at once, the plan comparison also covers batch export.",
+      "items": [
+        {
+          "title": "Put the music in order",
+          "body": "Use the order you intend to play, not the order the files happen to sort in. For a loose set of scans, compare the phrase at the bottom of one page with the opening of the next."
+        },
+        {
+          "title": "Check the page turn",
+          "body": "A held note or a rest near the edge of a scan is easy to overlook. When reviewing a combined melody, listen across the join rather than stopping and starting at each page boundary."
+        }
+      ]
+    },
+    {
+      "id": "recognition",
+      "title": "How the page is read",
+      "body": "Optical music recognition reads musical marks from a page image. Noteheads, stems and other marks work together: a dot just after a note can affect rhythm, while a dot on a notehead is something else.",
+      "items": [
+        {
+          "title": "What stays with you",
+          "body": "The downloaded file is yours to manage. The [privacy notice](/privacy/) explains how using the converter differs from sending a support request or paying for a subscription."
+        },
+        {
+          "title": "Who runs the site",
+          "body": "This is an independent site run by its owner. Read [about the recognition method](/about/) for more on its scope and limitations."
+        }
+      ]
+    },
+    {
+      "id": "return-to-tool",
+      "title": "Start with a score",
+      "body": "Choose a score."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does my download sound different from a recorded performance?",
+      "answer": "A performance can stretch beats or change emphasis from note to note. This conversion starts from the printed notes, so use the recording separately if you need to match a player’s phrasing."
+    },
+    {
+      "question": "What should I include if a passage comes out wrong?",
+      "answer": "Use the [contact form](/contact/) and describe where the passage is, what you expected to hear and what played instead. Mention the file type and your browser, and leave out private score material."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Sheet Music to MIDI",
+        "url": "https://site.example/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does my download sound different from a recorded performance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A performance can stretch beats or change emphasis from note to note. This conversion starts from the printed notes, so use the recording separately if you need to match a player’s phrasing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I include if a passage comes out wrong?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the contact form and describe where the passage is, what you expected to hear and what played instead. Mention the file type and your browser, and leave out private score material."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

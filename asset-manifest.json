@@ -1,0 +1,16 @@
+{
+  "available": [
+    "/images/home-hero.png",
+    "/images/printed-part.jpg",
+    "/images/reading-part.jpg",
+    "/images/score-stand.jpg",
+    "/images/vision-manifest.json",
+    "/images/entities/pages-per-score.svg",
+    "/images/entities/pages-per-month.svg",
+    "/images/entities/scores-per-batch.svg",
+    "/images/entities/merge-pages-into-one-piece.svg",
+    "/images/entities/correct-pitch-and-duration-against-the-score.svg",
+    "/images/entities/export-formats.svg"
+  ],
+  "missing": []
+}
